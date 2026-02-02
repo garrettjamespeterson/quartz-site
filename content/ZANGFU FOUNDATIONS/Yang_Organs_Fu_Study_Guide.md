@@ -479,7 +479,7 @@ The Triple Burner is unique — it is:
 
 ### Triple Burner 三焦
 - [ ] "Has name but no form"
-- [ ] Avenue for Original Qi (Yuán Qì)
+- [ ] Avenue for Source Qi (Yuán Qì)
 - [ ] Controls Water Passages
 - [ ] Three divisions: Mist (upper), Foam (middle), Swamp (lower)
 

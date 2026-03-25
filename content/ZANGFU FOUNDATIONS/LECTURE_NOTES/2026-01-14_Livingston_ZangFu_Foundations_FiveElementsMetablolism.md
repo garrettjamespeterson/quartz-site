@@ -122,7 +122,7 @@ The body constantly **separates clear from turbid** (清濁分離 *qīng zhuó f
 上焦如霧  
 *Shàng jiāo rú wù*
 
-The [[Heart]] and [[Lung|lungs]] in the upper burner distribute [[Qi|qì]], [[Blood|blood]], and [[Body Fluids|body fluids]] to all tissues **like a mist**.
+The [[Heart]] and [[Lung|lungs]] in the upper burner distribute [[Qi|qì]], [[Blood|blood]], and [[Jīn Yè|body fluids]] to all tissues **like a mist**.
 
 > [!example] Why "Mist"?
 > - **Rain** → you can shelter under a tree and stay dry

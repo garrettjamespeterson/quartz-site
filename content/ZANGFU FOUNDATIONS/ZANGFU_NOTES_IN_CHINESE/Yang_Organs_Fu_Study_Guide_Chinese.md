@@ -2,7 +2,7 @@
 audience: notes
 ---
 
-#organ/stomach #organ/small-intestine #organ/large-intestine #organ/gall-bladder #organ/bladder #organ/triple-burner #topic/physiology #substance/qi
+#organ/stomach #organ/small-intestine #organ/large-intestine #organ/gallbladder #organ/bladder #organ/triple-burner #topic/physiology #substance/qi
 
 # 六腑 Liù Fǔ — 六腑学习指南
 ## 综合学习指南

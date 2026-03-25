@@ -2,7 +2,7 @@
 audience: notes
 ---
 
-#organ/stomach #organ/small-intestine #organ/large-intestine #organ/gall-bladder #organ/bladder #organ/triple-burner #topic/physiology #substance/qi
+#organ/stomach #organ/small-intestine #organ/large-intestine #organ/gallbladder #organ/bladder #organ/triple-burner #topic/physiology #substance/qi
 
 # 六腑 Liù Fǔ — The Six Yang Organs
 ## Comprehensive Study Guide
@@ -54,7 +54,7 @@ audience: notes
 #### 1. Controls Receiving (Shòu Nà 受納)
 - Receives food and drink — called the "Sea of Food and Fluids" (**Shuǐ Gǔ Zhī Hǎi** 水穀之海)
 - Also called "Sea of Nourishment" (**Cāng Lǐn Zhī Guān** 倉廩之官)
-- Capacity to receive = foundation of postnatal [[Qi]]
+- Capacity to receive = foundation of postnatal [[Qì|Qi]]
 
 > [!quote] 《素問》 Sùwèn
 > *"The Stomach is the Sea of Water and Grain... it is the great source of the six Fu organs."*
@@ -62,8 +62,8 @@ audience: notes
 
 #### 2. Controls Rotting and Ripening (Fǔ Shú 腐熟)
 - Initial breakdown/fermentation of food
-- Transforms food into **chyme** for Spleen to extract [[Qi]]
-- Requires Stomach [[Qi]] and Stomach [[Yang]]
+- Transforms food into **chyme** for Spleen to extract [[Qì|Qi]]
+- Requires Stomach [[Qì|Qi]] and Stomach [[Yáng|Yang]]
 
 > [!warning] Pathology
 > **Stomach Qi Deficiency**: poor appetite, distension after eating, tiredness
@@ -88,7 +88,7 @@ audience: notes
 - Sour regurgitation
 
 #### 5. The Origin of Fluids (Jīn Yè Zhī Yuán 津液之源)
-- Stomach is the origin of [[Body Fluids]]
+- Stomach is the origin of [[Jīn Yè|Body Fluids]]
 - Needs adequate fluids to function (unlike Spleen which is impaired by Dampness)
 - Stomach easily develops [[Yin Deficiency]] and Dryness
 

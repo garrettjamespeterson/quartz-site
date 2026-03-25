@@ -50,7 +50,7 @@ audience: notes
 ---
 
 > [!abstract] Core Principle
-> The body and mind are not a mechanism but a **vortex of [[Qi]]** in various states of aggregation — from the completely material ([[Body Fluids]]) to the totally immaterial ([[Shen|Mind]]).
+> The body and mind are not a mechanism but a **vortex of [[Qì|Qi]]** in various states of aggregation — from the completely material ([[Jīn Yè|Body Fluids]]) to the totally immaterial ([[Shen|Mind]]).
 
 &nbsp;
 
@@ -60,10 +60,10 @@ audience: notes
 
 | Substance | Chinese | Nature | Primary Organ | Key Function |
 |:----------|:-------:|:------:|:-------------:|:-------------|
-| **[[Jing\|Essence]]** | 精 Jīng | Dense, fluid-like | [[Kidneys]] | Constitutional foundation |
-| **[[Qi]]** | 氣 Qì | Material ↔ Immaterial | All organs | Motive force for all activity |
+| **[[Jing\|Essence]]** | 精 Jīng | Dense, fluid-like | [[Kidney|Kidneys]] | Constitutional foundation |
+| **[[Qì|Qi]]** | 氣 Qì | Material ↔ Immaterial | All organs | Motive force for all activity |
 | **[[Blood]]** | 血 Xuè | Dense, material | [[Heart]] (governs), [[Liver]] (stores), [[Spleen]] (makes) | Nourishes & moistens |
-| **[[Body Fluids]]** | 津液 Jīn-Yè | Material, fluid | [[Spleen]], [[Lungs]], [[Kidneys]] | Moistens structures |
+| **[[Jīn Yè|Body Fluids]]** | 津液 Jīn-Yè | Material, fluid | [[Spleen]], [[Lung|Lungs]], [[Kidney|Kidneys]] | Moistens structures |
 | **[[Shen\|Mind]]** | 神 Shén | Most subtle, immaterial | [[Heart]] | Consciousness & cognition |
 
 &nbsp;
@@ -127,7 +127,7 @@ audience: notes
 
 | Type | Chinese | Origin | Location | Primary Function | Tonify With |
 |:-----|:-------:|:-------|:---------|:-----------------|:------------|
-| **Original** | 原氣 Yuán Qì | Pre-Heaven Essence | Between [[Kidneys]] → Source pts | Motive force; transforms all Qi | Source (Yuan) points |
+| **Original** | 原氣 Yuán Qì | Pre-Heaven Essence | Between [[Kidney|Kidneys]] → Source pts | Motive force; transforms all Qi | Source (Yuan) points |
 | **Food** | 谷氣 Gǔ Qì | [[Stomach]]/[[Spleen]] | Middle Burner → Chest | First stage; basis of Qi & Blood | [[Ren-12]], [[ST-36]] |
 | **Gathering** | 宗氣 Zōng Qì | Food-Qi + Air | Chest (Sea of Qi) | Nourishes HT/LU; circulation; voice | [[Ren-17]], [[LU-9]] |
 | **True** | 真氣 Zhēn Qì | Gathering + Original | Channels & organs | Final usable form | — |
@@ -171,9 +171,9 @@ audience: notes
 | **[[Spleen]]** | ↑ Ascends | Sinks | Diarrhea, prolapse |
 | **[[Stomach]]** | ↓ Descends | Rebels up | Nausea, vomiting, hiccup |
 | **[[Liver]]** | ↗ Ascends & extends | Stagnates OR rebels | Distension, irritability OR headache |
-| **[[Lungs]]** | ↓ Descends (+ diffuses out) | Fails to descend | Cough, asthma |
+| **[[Lung|Lungs]]** | ↓ Descends (+ diffuses out) | Fails to descend | Cough, asthma |
 | **[[Heart]]** | ↓ Descends | Fails to descend | Menstrual/sexual issues |
-| **[[Kidneys]]** | ↓ Descends (+ ↑ vapor) | Fails | Urinary issues |
+| **[[Kidney|Kidneys]]** | ↓ Descends (+ ↑ vapor) | Fails | Urinary issues |
 
 &nbsp;
 
@@ -306,8 +306,8 @@ audience: notes
 
 | Treasure | Organ | Cosmology | Density | Assessment |
 |:---------|:------|:----------|:--------|:-----------|
-| **[[Jing\|Essence]]** 精 | [[Kidneys]] | Earth | Densest | History; Scattered/Leather pulse |
-| **[[Qi]]** 氣 | [[Spleen]]/[[Stomach]] | Person | Rarefied | Day-to-day vitality |
+| **[[Jing\|Essence]]** 精 | [[Kidney|Kidneys]] | Earth | Densest | History; Scattered/Leather pulse |
+| **[[Qì|Qi]]** 氣 | [[Spleen]]/[[Stomach]] | Person | Rarefied | Day-to-day vitality |
 | **[[Shen\|Mind]]** 神 | [[Heart]] | Heaven | Most subtle | Eye lustre |
 
 > [!quote] Clinical Correlation
@@ -329,7 +329,7 @@ SPLEEN ──→ Food-Qi ──→ LUNGS ──→ HEART ──→ BLOOD
 ```
 
 > [!important] Clinical Pearl
-> To nourish [[Blood]], you must tonify **both [[Spleen]] AND [[Kidneys]]** — Post-Heaven and Pre-Heaven sources.
+> To nourish [[Blood]], you must tonify **both [[Spleen]] AND [[Kidney|Kidneys]]** — Post-Heaven and Pre-Heaven sources.
 
 &nbsp;
 
@@ -357,8 +357,8 @@ SPLEEN ──→ Food-Qi ──→ LUNGS ──→ HEART ──→ BLOOD
 | **[[Heart]]** | Governs Blood & vessels | Transforms Food-Qi → Blood |
 | **[[Spleen]]** | Makes Blood; holds in vessels | Deficient → hemorrhage |
 | **[[Liver]]** | Stores Blood | Regulates menstruation; nourishes eyes/sinews |
-| **[[Lungs]]** | Infuses Qi into vessels | Assists circulation |
-| **[[Kidneys]]** | Contributes via Essence/Marrow | Deep nourishment |
+| **[[Lung|Lungs]]** | Infuses Qi into vessels | Assists circulation |
+| **[[Kidney|Kidneys]]** | Contributes via Essence/Marrow | Deep nourishment |
 
 &nbsp;
 
@@ -418,7 +418,7 @@ SPLEEN ──→ Food-Qi ──→ LUNGS ──→ HEART ──→ BLOOD
 | **Movement** | Fast | Slow |
 | **Location** | Exterior (skin/muscles) | Interior (joints, brain, marrow) |
 | **Circulates with** | Defensive Qi | Nutritive Qi |
-| **Controlled by** | [[Lungs]], Upper Burner | [[Spleen]], [[Kidneys]], Lower Burner |
+| **Controlled by** | [[Lung|Lungs]], Upper Burner | [[Spleen]], [[Kidney|Kidneys]], Lower Burner |
 | **Manifests as** | Sweat, tears, saliva, mucus | Joint fluid, CSF |
 
 &nbsp;
@@ -429,7 +429,7 @@ SPLEEN ──→ Food-Qi ──→ LUNGS ──→ HEART ──→ BLOOD
 
 | Burner | Metaphor | Function |
 |:-------|:---------|:---------|
-| **Upper** | "Mist" | [[Lungs]] diffuse to skin |
+| **Upper** | "Mist" | [[Lung|Lungs]] diffuse to skin |
 | **Middle** | "Muddy Pool" | [[Stomach]] churns; SP transforms |
 | **Lower** | "Drainage Ditch" | KI/BL/Intestines excrete |
 
@@ -442,8 +442,8 @@ SPLEEN ──→ Food-Qi ──→ LUNGS ──→ HEART ──→ BLOOD
 | Organ | Role |
 |:------|:-----|
 | **[[Spleen]]** | Transforms/separates; directs pure ↑ impure ↓ |
-| **[[Lungs]]** | "Upper Source of Water" — diffuses & descends |
-| **[[Kidneys]]** | "Lower Source of Water" — vaporizes & provides heat |
+| **[[Lung|Lungs]]** | "Upper Source of Water" — diffuses & descends |
+| **[[Kidney|Kidneys]]** | "Lower Source of Water" — vaporizes & provides heat |
 | **[[Bladder]]** | Qi transformation → urine |
 | **[[Small Intestine]]** | Separates pure → BL, impure → L.I. |
 | **[[Triple Burner]]** | Assists all stages |
@@ -522,8 +522,8 @@ Father's Essence + Mother's Essence → Mind (at conception)
 | Sense | Primary Organ | Mind's Role |
 |:------|:--------------|:------------|
 | Sight | [[Liver]] | Heart brings Qi/Blood via vessels |
-| Hearing | [[Kidneys]] | Some tinnitus = Heart-Qi deficiency |
-| Smell | [[Lungs]] | Depends on both LU and HT |
+| Hearing | [[Kidney|Kidneys]] | Some tinnitus = Heart-Qi deficiency |
+| Smell | [[Lung|Lungs]] | Depends on both LU and HT |
 | Taste | [[Spleen]]/[[Heart]] | Tongue is offshoot of Heart |
 | Touch | — | Mind cognizes stimuli |
 
@@ -540,9 +540,9 @@ Father's Essence + Mother's Essence → Mind (at conception)
 |:--------|:------------------|:-------------|
 | Anger | [[Liver]] | [[Heart]] |
 | Joy | [[Heart]] | — |
-| Worry | [[Lungs]] | [[Heart]] |
+| Worry | [[Lung|Lungs]] | [[Heart]] |
 | Pensiveness | [[Spleen]] | [[Heart]] |
-| Fear | [[Kidneys]] | [[Heart]] |
+| Fear | [[Kidney|Kidneys]] | [[Heart]] |
 
 > [!example] Why Red Tongue Tip is So Common
 > Heart-Fire appears even in Liver, Spleen, or Kidney emotional patterns because **all emotions agitate the Heart**.
@@ -561,9 +561,9 @@ Father's Essence + Mother's Essence → Mind (at conception)
 | **Food-Qi** | [[Ren-12]], [[ST-36]] |
 | **Gathering Qi** | [[Ren-17]], [[LU-9]] |
 | **Defensive Qi** | [[LU-9]], [[ST-36]] |
-| **Blood (nourish)** | [[Ren-4]], [[ST-36]], [[LIV-8]], [[SP-6]] |
-| **Blood (cool)** | [[L.I.-11]], [[SP-10]] |
-| **Blood (move)** | [[KI-14]], [[SP-10]], [[LIV-3]] |
+| **Blood (nourish)** | [[Ren-4]], [[ST-36]], [[LR-8|LIV-8]], [[SP-6]] |
+| **Blood (cool)** | [[LI-11|L.I.-11]], [[SP-10]] |
+| **Blood (move)** | [[KI-14]], [[SP-10]], [[LR-3|LIV-3]] |
 
 &nbsp;
 
@@ -576,7 +576,7 @@ Father's Essence + Mother's Essence → Mind (at conception)
 | Move Qi stagnation (esp. upper/flanks) | [[TB-6]] |
 | Harmonize Heart-Kidneys | [[Ren-15]], [[Ren-4]] |
 | Tonify Fire of Gate of Life | [[Du-4]] (direct moxa) |
-| Regulate Cou Li (skin-muscle space) | [[LU-7]], [[L.I.-4]], [[ST-36]] |
+| Regulate Cou Li (skin-muscle space) | [[LU-7]], [[LI-4|L.I.-4]], [[ST-36]] |
 
 &nbsp;
 
@@ -584,11 +584,11 @@ Father's Essence + Mother's Essence → Mind (at conception)
 
 | Organ | Point |
 |:------|:------|
-| [[Kidneys]] | [[KI-3]] Tàixī |
-| [[Liver]] | [[LIV-3]] Tàichōng |
-| [[Heart]] | [[HE-7]] Shénmén |
+| [[Kidney|Kidneys]] | [[KI-3]] Tàixī |
+| [[Liver]] | [[LR-3|LIV-3]] Tàichōng |
+| [[Heart]] | [[HT-7|HE-7]] Shénmén |
 | [[Spleen]] | [[SP-3]] Tàibái |
-| [[Lungs]] | [[LU-9]] Tàiyuān |
+| [[Lung|Lungs]] | [[LU-9]] Tàiyuān |
 
 &nbsp;
 
